@@ -1,0 +1,30 @@
+===== PCIe CURRENT LINKS =====
+COMMAND START: 2026-12-07 11:26:50 +08:00
+
+Device       : NVMe HYV512X3Q(XT)
+InstanceId   : PCI\VEN_1E4B&DEV_1202&SUBSYS_12021E4B&REV_01\4&db6900a&0&0009
+CurrentSpeed : 8.0 GT/s
+MaxSpeed     : 8.0 GT/s
+CurrentWidth : x4
+MaxWidth     : x4
+
+
+Device       : AMD Radeon RX 5700 XT
+InstanceId   : PCI\VEN_1002&DEV_731F&SUBSYS_51011849&REV_C1\6&211E7886&0&00000019
+CurrentSpeed : 16.0 GT/s
+MaxSpeed     : 16.0 GT/s
+CurrentWidth : x16
+MaxWidth     : x16
+
+EXIT CODE: 
+COMMAND END: 2026-12-07 11:26:52 +08:00
+
+===== WHEA AND PCI HEALTH =====
+COMMAND START: 2026-12-07 11:26:49 +08:00
+WHEA-Logger System events
+WHEA_LOGGER_COUNT=0
+Kernel-WHEA/Errors warnings and errors
+Kernel-WHEA/Operational warnings and errors
+PCI Operational warnings and errors
+EXIT CODE: 
+COMMAND END: 2026-12-07 11:26:50 +08:00

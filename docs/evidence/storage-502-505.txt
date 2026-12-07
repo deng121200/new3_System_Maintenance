@@ -1,0 +1,631 @@
+COMMAND START: 2026-12-07 11:26:49 +08:00
+
+Time            : 2026/12/7 9:56:24
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:24
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:15
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:15
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:15
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:15
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:15
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:15
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:15
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:15
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:14
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:14
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:14
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:14
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:13
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:13
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:13
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:13
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:12
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:12
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:04
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:04
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:56:02
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:56:02
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:53
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:53
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:53
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:53
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:53
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:53
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:51
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:51
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:50
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:50
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:47
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:47
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:47
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:47
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:46
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:46
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:46
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:46
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:45
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:45
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:45
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:45
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:44
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:44
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:40
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:40
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:39
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:39
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:39
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/7 9:55:38
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/7 9:55:38
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/5 19:45:25
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/5 19:45:25
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/5 19:44:25
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/5 19:44:25
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+Time            : 2026/12/5 12:53:09
+EventId         : 502
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 0xc000009c
+DownLevelStatus : 
+SrbStatus       : 
+SenseKey        : 
+Asc             : 
+
+Time            : 2026/12/5 12:53:09
+EventId         : 505
+Model           : NULLHYV512X3Q(XT)
+Serial          : 0000_0000_0000_0000_0C82_D554_0005_0162.
+IrpStatus       : 
+DownLevelStatus : 0xc000009c
+SrbStatus       : 132
+SenseKey        : 3
+Asc             : 17
+
+NVME_BY_EVENT_ID
+
+Name Count
+---- -----
+502     30
+505     31
+
+NVME_RANGE
+
+Count             : 61
+First             : 2026/12/5 12:53:09
+Last              : 2026/12/7 9:56:24
+IrpStatuses       : 0xc000009c
+DownLevelStatuses : 0xc000009c
+SenseKeys         : 3
+AsciiAsc          : 17
+
+EXIT CODE: 
+COMMAND END: 2026-12-07 11:26:49 +08:00

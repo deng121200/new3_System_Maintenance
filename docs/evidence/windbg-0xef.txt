@@ -1,0 +1,451 @@
+Opened log file 'C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\logs\windbg-minidump-0xef.txt'
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.032 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+
+Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\raw\120726-11734-01.dmp]
+Mini Kernel Dump File: Only registers and stack trace are available
+
+WARNING: Empty Dump Data Extension block was ignored
+WARNING: Empty Dump Data Extension block was ignored
+WARNING: Empty Dump Data Extension block was ignored
+WARNING: Empty Dump Data Extension block was ignored
+WARNING: Empty Dump Data Extension block was ignored
+WARNING: Empty Dump Data Extension block was ignored
+WARNING: Empty Dump Data Extension block was ignored
+WARNING: Empty Dump Data Extension block was ignored
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+Symbol search path is: srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+Executable search path is: 
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Kernel.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Usb4Kd.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\winrt.natvis'
+Windows 10 Kernel Version 26100 MP (12 procs) Free x64
+Product: WinNt, suite: TerminalServer SingleUserTS
+Kernel base = 0xfffff806`b5c00000 PsLoadedModuleList = 0xfffff806`b6af56a0
+Debug session time: Mon Dec  7 09:55:21.419 2026 (UTC + 8:00)
+System Uptime: 0 days 0:00:11.157
+Loading Kernel Symbols
+...............................................................
+................................................................
+...........................................
+Loading User Symbols
+Loading unloaded module list
+..........
+ReadVirtual() failed in GetXStateConfiguration() first read attempt (error == 0.)
+For analysis of this file, run !analyze -v
+5: kd> .symfix; .reload; !analyze -v; .bugcheck; kb; lm; q
+Loading Kernel Symbols
+..
+
+Press ctrl-c (cdb, kd, ntsd) or ctrl-break (windbg) to abort symbol loads that take too long.
+Run !sym noisy before .reload to track down problems loading symbols.
+
+.............................................................
+................................................................
+...........................................
+Loading User Symbols
+Loading unloaded module list
+..........
+Loading Kernel Symbols
+..
+
+Press ctrl-c (cdb, kd, ntsd) or ctrl-break (windbg) to abort symbol loads that take too long.
+Run !sym noisy before .reload to track down problems loading symbols.
+
+.............................................................
+................................................................
+...........................................
+Loading User Symbols
+Loading unloaded module list
+..........
+*******************************************************************************
+*                                                                             *
+*                        Bugcheck Analysis                                    *
+*                                                                             *
+*******************************************************************************
+
+CRITICAL_PROCESS_DIED (ef)
+        A critical system process died
+Arguments:
+Arg1: ffff890ab0d3c0c0, Process object or thread object
+Arg2: 0000000000000000, If this is 0, a process died. If this is 1, a thread died.
+Arg3: ffff890ab0d3c0c0, The process object that initiated the termination.
+Arg4: 0000000000000000, Additional triage data.
+
+Debugging Details:
+------------------
+
+
+KEY_VALUES_STRING: 1
+
+    Key  : Analysis.CPU.mSec
+    Value: 3187
+
+    Key  : Analysis.Elapsed.mSec
+    Value: 3332
+
+    Key  : Analysis.IO.Other.Mb
+    Value: 36
+
+    Key  : Analysis.IO.Read.Mb
+    Value: 1
+
+    Key  : Analysis.IO.Write.Mb
+    Value: 47
+
+    Key  : Analysis.Init.CPU.mSec
+    Value: 890
+
+    Key  : Analysis.Init.Elapsed.mSec
+    Value: 55158
+
+    Key  : Analysis.Memory.CommitPeak.Mb
+    Value: 80
+
+    Key  : Analysis.Version.DbgEng
+    Value: 10.0.29708.1000
+
+    Key  : Analysis.Version.Description
+    Value: 10.2608.26.1 amd64fre
+
+    Key  : Analysis.Version.Ext
+    Value: 1.2608.26.1
+
+    Key  : Bugcheck.Code.LegacyAPI
+    Value: 0xef
+
+    Key  : Bugcheck.Code.TargetModel
+    Value: 0xef
+
+    Key  : CriticalProcessDied.Process
+    Value: svchost.exe
+
+    Key  : Dump.Attributes.AsUlong
+    Value: 0x20008
+
+    Key  : Dump.Attributes.KernelGeneratedTriageDump
+    Value: 1
+
+    Key  : Failure.Bucket
+    Value: 0xEF_svchost.exe_IMAGE_svchost.exe
+
+    Key  : Failure.Hash
+    Value: {8351aa77-8599-ab0d-03db-a969fc4b31fe}
+
+    Key  : WER.OS.Platform
+    Value: Windows
+
+    Key  : WER.OS.Version
+    Value: 10.0.26100.9974
+
+    Key  : WER.System.BIOSRevision
+    Value: 5.17.0.0
+
+
+BUGCHECK_CODE:  ef
+
+BUGCHECK_P1: ffff890ab0d3c0c0
+
+BUGCHECK_P2: 0
+
+BUGCHECK_P3: ffff890ab0d3c0c0
+
+BUGCHECK_P4: 0
+
+FILE_IN_CAB:  120726-11734-01.dmp
+
+DUMP_FILE_ATTRIBUTES: 0x20008
+  Kernel Generated Triage Dump
+
+FAULTING_THREAD:  ffff890aac5310c0
+
+PROCESS_NAME:  svchost.exe
+
+CRITICAL_PROCESS:  svchost.exe
+
+IMAGE_NAME:  svchost.exe
+
+MODULE_NAME: svchost
+
+FAULTING_MODULE: 0000000000000000 
+
+BLACKBOXBSD: 1 (!blackboxbsd)
+
+
+BLACKBOXNTFS: 1 (!blackboxntfs)
+
+
+CUSTOMER_CRASH_COUNT:  1
+
+STACK_TEXT:  
+fffffd8f`df07a8b8 fffff806`b6391060     : 00000000`000000ef ffff890a`b0d3c0c0 00000000`00000000 ffff890a`b0d3c0c0 : nt!KeBugCheckEx
+fffffd8f`df07a8c0 fffff806`b6482fc7     : ffff890a`b0d3c0c0 00000000`00000000 00000000`00000000 fffff806`b6094bcd : nt!PspCatchCriticalBreak+0x128
+fffffd8f`df07a960 fffff806`b64a662f     : ffff890a`b0d3c0c0 00000000`00000000 ffff890a`b0d3c0c0 00000000`00000000 : nt!PspTerminateAllThreads+0x27f
+fffffd8f`df07a9e0 fffff806`b66f56b8     : 00000000`00000000 00000000`00000001 ffff890a`ac5310c0 ffff890a`b0d3c0c0 : nt!PspTerminateProcess+0xf7
+fffffd8f`df07aa20 fffff806`b62cf528     : ffff890a`b0d3c0c0 ffff890a`ac5310c0 01dd85ee`0398d57f 000f0000`0000000e : nt!NtTerminateProcess+0x118
+fffffd8f`df07aaa0 00007fff`2a716964     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : nt!KiSystemServiceCopyEnd+0x28
+0000000f`6597f8b8 00000000`00000000     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : 0x00007fff`2a716964
+
+
+STACK_COMMAND: .process /r /p 0xffff890ab0d3c0c0; .thread /r /p 0xffff890aac5310c0 ; kb
+
+FAILURE_BUCKET_ID:  0xEF_svchost.exe_IMAGE_svchost.exe
+
+OS_VERSION:  10.0.26100.9974
+
+OSPLATFORM_TYPE:  x64
+
+OSNAME:  Windows 10
+
+FAILURE_ID_HASH:  {8351aa77-8599-ab0d-03db-a969fc4b31fe}
+
+Followup:     MachineOwner
+---------
+
+Bugcheck code 000000EF
+Arguments ffff890a`b0d3c0c0 00000000`00000000 ffff890a`b0d3c0c0 00000000`00000000
+ # RetAddr               : Args to Child                                                           : Call Site
+00 fffff806`b6391060     : 00000000`000000ef ffff890a`b0d3c0c0 00000000`00000000 ffff890a`b0d3c0c0 : nt!KeBugCheckEx
+01 fffff806`b6482fc7     : ffff890a`b0d3c0c0 00000000`00000000 00000000`00000000 fffff806`b6094bcd : nt!PspCatchCriticalBreak+0x128
+02 fffff806`b64a662f     : ffff890a`b0d3c0c0 00000000`00000000 ffff890a`b0d3c0c0 00000000`00000000 : nt!PspTerminateAllThreads+0x27f
+03 fffff806`b66f56b8     : 00000000`00000000 00000000`00000001 ffff890a`ac5310c0 ffff890a`b0d3c0c0 : nt!PspTerminateProcess+0xf7
+04 fffff806`b62cf528     : ffff890a`b0d3c0c0 ffff890a`ac5310c0 01dd85ee`0398d57f 000f0000`0000000e : nt!NtTerminateProcess+0x118
+05 00007fff`2a716964     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : nt!KiSystemServiceCopyEnd+0x28
+06 00000000`00000000     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : 0x00007fff`2a716964
+start             end                 module name
+fffff806`44b40000 fffff806`44b67000   mcupdate   (deferred)             
+fffff806`47570000 fffff806`4757b000   kdcom      (deferred)             
+fffff806`47580000 fffff806`4758d000   symcryptk   (deferred)             
+fffff806`475a0000 fffff806`475cb000   tm         (deferred)             
+fffff806`475d0000 fffff806`4765d000   CLFS       (deferred)             
+fffff806`47670000 fffff806`47759000   cng        (deferred)             
+fffff806`47760000 fffff806`47775000   winaccel   (deferred)             
+fffff806`47780000 fffff806`4779d000   PSHED      (deferred)             
+fffff806`477b0000 fffff806`477bd000   BOOTVID    (deferred)             
+fffff806`477d0000 fffff806`478e8000   clipsp     (deferred)             
+fffff806`478f0000 fffff806`47981000   FLTMGR     (deferred)             
+fffff806`47990000 fffff806`479c6000   ksecdd     (deferred)             
+fffff806`479d0000 fffff806`47a35000   msrpc      (deferred)             
+fffff806`47a40000 fffff806`47a52000   cmimcext   (deferred)             
+fffff806`47a60000 fffff806`47a76000   werkernel   (deferred)             
+fffff806`47a80000 fffff806`47a8d000   ntosext    (deferred)             
+fffff806`47aa0000 fffff806`47b67000   win32k     (deferred)             
+fffff806`47b70000 fffff806`47b90000   watchdog   (deferred)             
+fffff806`47ba0000 fffff806`480b1000   dxgkrnl    (deferred)             
+fffff806`480c0000 fffff806`480cd000   WMILIB     (deferred)             
+fffff806`480e0000 fffff806`481fe000   CI         (deferred)             
+fffff806`48210000 fffff806`48230000   globmerger   (deferred)             
+fffff806`48240000 fffff806`48330000   Wdf01000   (deferred)             
+fffff806`48340000 fffff806`48357000   WDFLDR     (deferred)             
+fffff806`48360000 fffff806`48373000   WppRecorder   (deferred)             
+fffff806`48380000 fffff806`4838f000   PRM        (deferred)             
+fffff806`483a0000 fffff806`483ca000   acpiex     (deferred)             
+fffff806`483d0000 fffff806`483df000   msseccore   (deferred)             
+fffff806`483f0000 fffff806`484c6000   ACPI       (deferred)             
+fffff806`484d0000 fffff806`484dd000   msisadrv   (deferred)             
+fffff806`484f0000 fffff806`48583000   pci        (deferred)             
+fffff806`48590000 fffff806`485ea000   tpm        (deferred)             
+fffff806`48b80000 fffff806`48b8e000   amdwps     (deferred)             
+fffff806`48ba0000 fffff806`48bb8000   WindowsTrustedRT   (deferred)             
+fffff806`48bc0000 fffff806`48c5f000   intelpep   (deferred)             
+fffff806`48c70000 fffff806`48c7c000   WindowsTrustedRTProxy   (deferred)             
+fffff806`48c90000 fffff806`48ca3000   IntelPMT   (deferred)             
+fffff806`48cb0000 fffff806`48cc7000   pcw        (deferred)             
+fffff806`48cd0000 fffff806`48cec000   vdrvroot   (deferred)             
+fffff806`48d00000 fffff806`48d35000   pdc        (deferred)             
+fffff806`48d40000 fffff806`48d58000   CEA        (deferred)             
+fffff806`48d60000 fffff806`48d96000   partmgr    (deferred)             
+fffff806`48da0000 fffff806`48e98000   spaceport   (deferred)             
+fffff806`48ea0000 fffff806`48ebe000   volmgr     (deferred)             
+fffff806`48ed0000 fffff806`48f37000   volmgrx    (deferred)             
+fffff806`48f40000 fffff806`48f63000   mountmgr   (deferred)             
+fffff806`48f70000 fffff806`48fa9000   storahci   (deferred)             
+fffff806`48fb0000 fffff806`4922c000   storport   (deferred)             
+fffff806`49240000 fffff806`49290000   stornvme   (deferred)             
+fffff806`492a0000 fffff806`492c8000   EhStorClass   (deferred)             
+fffff806`492d0000 fffff806`492ed000   fileinfo   (deferred)             
+fffff806`49300000 fffff806`49347000   Wof        (deferred)             
+fffff806`49780000 fffff806`49828000   WdFilter   (deferred)             
+fffff806`49830000 fffff806`49bb9000   Ntfs       (deferred)             
+fffff806`49bc0000 fffff806`49bcf000   Fs_Rec     (deferred)             
+fffff806`49be0000 fffff806`49da4000   ndis       (deferred)             
+fffff806`49db0000 fffff806`49e65000   NETIO      (deferred)             
+fffff806`49e70000 fffff806`49ea8000   ksecpkg    (deferred)             
+fffff806`49eb0000 fffff806`49ed4000   Kerb3961Kernel   (deferred)             
+fffff806`49ee0000 fffff806`49ef0000   amdpsp     (deferred)             
+fffff806`49f00000 fffff806`4a259000   tcpip      (deferred)             
+fffff806`4a260000 fffff806`4a2e9000   fwpkclnt   (deferred)             
+fffff806`4a2f0000 fffff806`4a32b000   wfplwfs    (deferred)             
+fffff806`4a330000 fffff806`4a41c000   fvevol     (deferred)             
+fffff806`4a430000 fffff806`4a43b000   volume     (deferred)             
+fffff806`4a440000 fffff806`4a4c5000   volsnap    (deferred)             
+fffff806`4a4d0000 fffff806`4a520000   rdyboost   (deferred)             
+fffff806`4a530000 fffff806`4a54d000   nvmedisk   (deferred)             
+fffff806`4a560000 fffff806`4a58b000   mup        (deferred)             
+fffff806`4a590000 fffff806`4a5a4000   iorate     (deferred)             
+fffff806`4a5d0000 fffff806`4a5f1000   disk       (deferred)             
+fffff806`4a600000 fffff806`4a67c000   CLASSPNP   (deferred)             
+fffff806`55200000 fffff806`55239000   cdrom      (deferred)             
+fffff806`55240000 fffff806`55258000   filecrypt   (deferred)             
+fffff806`55260000 fffff806`55270000   tbs        (deferred)             
+fffff806`55280000 fffff806`552b5000   UCPD       (deferred)             
+fffff806`552c0000 fffff806`552cd000   Null       (deferred)             
+fffff806`552e0000 fffff806`552ea000   Beep       (deferred)             
+fffff806`552f0000 fffff806`55301000   uiomap     (deferred)             
+fffff806`55310000 fffff806`5532a000   BasicDisplay   (deferred)             
+fffff806`55330000 fffff806`55343000   BasicRender   (deferred)             
+fffff806`55350000 fffff806`5536c000   Npfs       (deferred)             
+fffff806`55380000 fffff806`55394000   Msfs       (deferred)             
+fffff806`553a0000 fffff806`553e5000   CimFS      (deferred)             
+fffff806`553f0000 fffff806`5541a000   tdx        (deferred)             
+fffff806`55420000 fffff806`55431000   TDI        (deferred)             
+fffff806`55440000 fffff806`55499000   netbt      (deferred)             
+fffff806`554a0000 fffff806`554b6000   afunix     (deferred)             
+fffff806`554c0000 fffff806`55577000   afd        (deferred)             
+fffff806`55580000 fffff806`5559e000   vwififlt   (deferred)             
+fffff806`555b0000 fffff806`555e2000   pacer      (deferred)             
+fffff806`555f0000 fffff806`55608000   ndiscap    (deferred)             
+fffff806`55610000 fffff806`55629000   netbios    (deferred)             
+fffff806`55630000 fffff806`5570d000   Vid        (deferred)             
+fffff806`55720000 fffff806`55749000   winhvr     (deferred)             
+fffff806`55750000 fffff806`557de000   rdbss      (deferred)             
+fffff806`55870000 fffff806`55898000   crashdmp   (deferred)             
+fffff806`55a50000 fffff806`55a6c000   bam        (deferred)             
+fffff806`55a80000 fffff806`55add000   ahcache    (deferred)             
+fffff806`55b60000 fffff806`55b6f000   amdxe      (deferred)             
+fffff806`55b80000 fffff806`55bdc000   amdfendr   (deferred)             
+fffff806`55bf0000 fffff806`55c04000   CompositeBus   (deferred)             
+fffff806`55c10000 fffff806`55c21000   kdnic      (deferred)             
+fffff806`55c30000 fffff806`55c4c000   amdsafd    (deferred)             
+fffff806`55c60000 fffff806`55cd5000   portcls    (deferred)             
+fffff806`55ce0000 fffff806`55d00000   drmk       (deferred)             
+fffff806`55d10000 fffff806`55d97000   ks         (deferred)             
+fffff806`55da0000 fffff806`55db3000   ksthunk    (deferred)             
+fffff806`55dc0000 fffff806`55dd6000   umbus      (deferred)             
+fffff806`55de0000 fffff806`55dee000   wmiacpi    (deferred)             
+fffff806`55e00000 fffff806`55ec2000   USBXHCI    (deferred)             
+fffff806`55ed0000 fffff806`55f18000   ucx01000   (deferred)             
+fffff806`55f20000 fffff806`56000000   rt68cx21x64   (deferred)             
+fffff806`56010000 fffff806`5606e000   netadaptercx   (deferred)             
+fffff806`56080000 fffff806`5609f000   ExecutionContext   (deferred)             
+fffff806`560b0000 fffff806`56164000   UsbHub3    (deferred)             
+fffff806`56170000 fffff806`56180000   USBD       (deferred)             
+fffff806`56190000 fffff806`5619c000   mshidkmdf   (deferred)             
+fffff806`561b0000 fffff806`561ff000   HIDCLASS   (deferred)             
+fffff806`56210000 fffff806`56224000   kbdhid     (deferred)             
+fffff806`56230000 fffff806`56245000   kbdclass   (deferred)             
+fffff806`56250000 fffff806`56262000   mouhid     (deferred)             
+fffff806`56270000 fffff806`56285000   mouclass   (deferred)             
+fffff806`56290000 fffff806`562ce000   AtihdWT6   (deferred)             
+fffff806`56670000 fffff806`5670a000   csc        (deferred)             
+fffff806`56710000 fffff806`56750000   ViGEmBus   (deferred)             
+fffff806`56760000 fffff806`56773000   nsiproxy   (deferred)             
+fffff806`56780000 fffff806`56790000   npsvctrig   (deferred)             
+fffff806`567a0000 fffff806`567b1000   mssmbios   (deferred)             
+fffff806`567c0000 fffff806`567f1000   dfsc       (deferred)             
+fffff806`56800000 fffff806`56835000   msgpioclx   (deferred)             
+fffff806`56840000 fffff806`5688a000   amdppm     (deferred)             
+fffff806`56890000 fffff806`5689a000   amdgpio3   (deferred)             
+fffff806`568a0000 fffff806`568b3000   UEFI       (deferred)             
+fffff806`568c0000 fffff806`568ca000   amdfendrmgr   (deferred)             
+fffff806`568d0000 fffff806`568de000   NdisVirtualBus   (deferred)             
+fffff806`568f0000 fffff806`568fc000   swenum     (deferred)             
+fffff806`56910000 fffff806`56926000   vhf        (deferred)             
+fffff806`56930000 fffff806`5694a000   HIDPARSE   (deferred)             
+fffff806`56950000 fffff806`5695f000   uuycinput   (deferred)             
+fffff806`56970000 fffff806`56980000   rdpbus     (deferred)             
+fffff806`56990000 fffff806`56999000   uuycinputmf   (deferred)             
+fffff806`569a0000 fffff806`5cb0a000   amdkmdag   (deferred)             
+fffff806`5cb10000 fffff806`5cb42000   HDAudBus   (deferred)             
+fffff806`5cb50000 fffff806`5cb5b000   AMDPCIDev   (deferred)             
+fffff806`5cb60000 fffff806`5cb7e000   serial     (deferred)             
+fffff806`5cb90000 fffff806`5cba0000   serenum    (deferred)             
+fffff806`5cbb0000 fffff806`5cbbd000   amdgpio2   (deferred)             
+fffff806`5cbd0000 fffff806`5cbf9000   nevaudio   (deferred)             
+fffff806`5cc00000 fffff806`5cc30000   USBSTOR    (deferred)             
+fffff806`5cc40000 fffff806`5cc74000   usbccgp    (deferred)             
+fffff806`5cc80000 fffff806`5cc94000   hidusb     (deferred)             
+fffff806`5cca0000 fffff806`5cd0c000   fastfat    (deferred)             
+fffff806`5cd20000 fffff806`5cd43000   WinUSB     (deferred)             
+fffff806`5cd50000 fffff806`5cea1000   rtucx21x64   (deferred)             
+fffff806`5ceb0000 fffff806`5d1f6000   win32kbase   (deferred)             
+fffff806`5d570000 fffff806`5dbed000   RTKVHD64   (deferred)             
+fffff806`5dc00000 fffff806`5dd27000   dxgmms2    (deferred)             
+fffff806`5dd30000 fffff806`5dd82000   cdd        (deferred)             
+fffff806`5dd90000 fffff806`5ddb0000   monitor    (deferred)             
+fffff806`5dde0000 fffff806`5ddf8000   dump_storport   (deferred)             
+fffff806`5de60000 fffff806`5deb0000   dump_stornvme   (deferred)             
+fffff806`5def0000 fffff806`5df14000   dump_dumpfve   (deferred)             
+fffff806`5df20000 fffff806`5df83000   WUDFRd     (deferred)             
+fffff806`5df90000 fffff806`5dfa7000   IndirectKmd   (deferred)             
+fffff806`5dfb0000 fffff806`5dffa000   usbaudio   (deferred)             
+fffff806`5e000000 fffff806`5e016000   condrv     (deferred)             
+fffff806`5e940000 fffff806`5ed7b000   win32kfull   (deferred)             
+fffff806`5ed80000 fffff806`5eda6000   win32kbase_rs   (deferred)             
+fffff806`b5c00000 fffff806`b7050000   nt         (pdb symbols)          C:\ProgramData\dbg\sym\ntkrnlmp.pdb\CE884F70F5A9025D53DB35D8BE8BFF791\ntkrnlmp.pdb
+fffff806`b7400000 fffff806`b7406000   hal        (deferred)             
+
+Unloaded modules:
+fffff806`558c0000 fffff806`558dd000   dump_storpor
+fffff806`55940000 fffff806`55995000   dump_stornvm
+fffff806`559d0000 fffff806`559f9000   dump_dumpfve
+fffff806`55af0000 fffff806`55b58000   WUDFRd.sys
+fffff806`55a00000 fffff806`55a25000   dam.sys 
+fffff806`55a30000 fffff806`55a49000   KMPDC.sys
+fffff806`48770000 fffff806`4877e000   WdBoot.sys
+fffff806`4a5b0000 fffff806`4a5c6000   hwpolicy.sys
+fffff806`49350000 fffff806`4977d000   wesp.sys
+fffff806`485f0000 fffff806`4876a000   wesp_elam.sy
+quit:
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Kernel.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Usb4Kd.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\winrt.natvis'

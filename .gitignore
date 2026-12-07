@@ -1,0 +1,9 @@
+# 诊断原始产物，体积过大不入库
+.scratch/
+*.dmp
+*.zip
+*.7z
+
+# 系统文件
+Thumbs.db
+desktop.ini

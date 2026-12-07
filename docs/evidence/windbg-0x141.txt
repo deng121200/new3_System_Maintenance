@@ -1,0 +1,433 @@
+Opened log file 'C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\logs\windbg-watchdog-0840-full.txt'
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.031 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+
+Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\raw\LiveKernelReports\WATCHDOG-20261207-0840.dmp]
+Kernel Bitmap Dump File: Kernel address space is available, User address space may not be available.
+
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+Symbol search path is: srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+Executable search path is: 
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Kernel.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Usb4Kd.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\winrt.natvis'
+Windows 10 Kernel Version 26300 MP (12 procs) Free x64
+Product: WinNt, suite: TerminalServer SingleUserTS
+Edition build lab: 26100.1.amd64fre.ge_release.240331-1435
+Kernel base = 0xfffff806`ad800000 PsLoadedModuleList = 0xfffff806`ae6f56a0
+Debug session time: Mon Dec  7 08:40:45.587 2026 (UTC + 8:00)
+System Uptime: 1 days 4:12:46.733
+Loading Kernel Symbols
+...............................................................
+................................................................
+................................................................
+................
+Loading User Symbols
+
+Loading unloaded module list
+.............
+
++------------------------------------------------------------------------+
+| This target supports Hardware-enforced Stack Protection. A HW based    |
+| "Shadow Stack" may be available to assist in debugging and analysis.   |
+| See aka.ms/userhsp for more info.                                      |
+|                                                                        |
+| dps @ssp                                                               |
+|                                                                        |
++------------------------------------------------------------------------+
+
+For analysis of this file, run !analyze -v
+0: kd> .symfix; .reload; !analyze -v; .bugcheck; kb; lm m amdkmdag; q
+Loading Kernel Symbols
+...............................................................
+................................................................
+................................................................
+................
+Loading User Symbols
+
+Loading unloaded module list
+.............
+Loading Kernel Symbols
+...............................................................
+................................................................
+................................................................
+................
+Loading User Symbols
+
+Loading unloaded module list
+.............
+*******************************************************************************
+*                                                                             *
+*                        Bugcheck Analysis                                    *
+*                                                                             *
+*******************************************************************************
+
+VIDEO_ENGINE_TIMEOUT_DETECTED (141)
+One of the display engines failed to respond in timely fashion.
+(This code can never be used for a real BugCheck; it is used to identify live dumps.)
+Arguments:
+Arg1: ffffad0d79dd6010, Optional pointer to internal TDR recovery context (TDR_RECOVERY_CONTEXT).
+Arg2: fffff8064f9c7e40, The pointer into responsible device driver module (e.g. owner tag).
+Arg3: 0000000000000000, The secondary driver specific bucketing key.
+Arg4: ffffad0d8ccbb080, Optional internal context dependent data.
+
+Debugging Details:
+------------------
+
+Unable to load image \SystemRoot\System32\DriverStore\FileRepository\u0417878.inf_amd64_cf56f0cbce08e931\B417693\amdkmdag.sys, Win32 error 0n2
+
+KEY_VALUES_STRING: 1
+
+    Key  : Analysis.CPU.mSec
+    Value: 3140
+
+    Key  : Analysis.Elapsed.mSec
+    Value: 9647
+
+    Key  : Analysis.IO.Other.Mb
+    Value: 0
+
+    Key  : Analysis.IO.Read.Mb
+    Value: 1
+
+    Key  : Analysis.IO.Write.Mb
+    Value: 0
+
+    Key  : Analysis.Init.CPU.mSec
+    Value: 828
+
+    Key  : Analysis.Init.Elapsed.mSec
+    Value: 1165
+
+    Key  : Analysis.Memory.CommitPeak.Mb
+    Value: 104
+
+    Key  : Analysis.Version.DbgEng
+    Value: 10.0.29708.1000
+
+    Key  : Analysis.Version.Description
+    Value: 10.2608.26.1 amd64fre
+
+    Key  : Analysis.Version.Ext
+    Value: 1.2608.26.1
+
+    Key  : Bugcheck.Code.LegacyAPI
+    Value: 0x141
+
+    Key  : Bugcheck.Code.TargetModel
+    Value: 0x141
+
+    Key  : Dump.Attributes.AsUlong
+    Value: 0x10
+
+    Key  : Failure.Bucket
+    Value: LKD_0x141_IMAGE_amdkmdag.sys
+
+    Key  : Failure.Exception.IP.Address
+    Value: 0xfffff8064f9c7e40
+
+    Key  : Failure.Exception.IP.Module
+    Value: amdkmdag
+
+    Key  : Failure.Exception.IP.Offset
+    Value: 0x1e7e40
+
+    Key  : Failure.Hash
+    Value: {48b738dd-5a92-7ff8-63d0-f075fc680fe0}
+
+    Key  : Faulting.IP.Type
+    Value: Paged
+
+    Key  : Hypervisor.Enlightenments.Value
+    Value: 0
+
+    Key  : Hypervisor.Enlightenments.ValueHex
+    Value: 0x0
+
+    Key  : Hypervisor.Flags.AnyHypervisorPresent
+    Value: 0
+
+    Key  : Hypervisor.Flags.ApicEnlightened
+    Value: 0
+
+    Key  : Hypervisor.Flags.ApicVirtualizationAvailable
+    Value: 1
+
+    Key  : Hypervisor.Flags.AsyncMemoryHint
+    Value: 0
+
+    Key  : Hypervisor.Flags.CoreSchedulerRequested
+    Value: 0
+
+    Key  : Hypervisor.Flags.CpuManager
+    Value: 0
+
+    Key  : Hypervisor.Flags.DeprecateAutoEoi
+    Value: 0
+
+    Key  : Hypervisor.Flags.DynamicCpuDisabled
+    Value: 0
+
+    Key  : Hypervisor.Flags.Epf
+    Value: 0
+
+    Key  : Hypervisor.Flags.ExtendedProcessorMasks
+    Value: 0
+
+    Key  : Hypervisor.Flags.HardwareMbecAvailable
+    Value: 1
+
+    Key  : Hypervisor.Flags.MaxBankNumber
+    Value: 0
+
+    Key  : Hypervisor.Flags.MemoryZeroingControl
+    Value: 0
+
+    Key  : Hypervisor.Flags.NoExtendedRangeFlush
+    Value: 0
+
+    Key  : Hypervisor.Flags.NoNonArchCoreSharing
+    Value: 0
+
+    Key  : Hypervisor.Flags.Phase0InitDone
+    Value: 0
+
+    Key  : Hypervisor.Flags.PowerSchedulerQos
+    Value: 0
+
+    Key  : Hypervisor.Flags.RootScheduler
+    Value: 0
+
+    Key  : Hypervisor.Flags.SynicAvailable
+    Value: 0
+
+    Key  : Hypervisor.Flags.UseQpcBias
+    Value: 0
+
+    Key  : Hypervisor.Flags.Value
+    Value: 16908288
+
+    Key  : Hypervisor.Flags.ValueHex
+    Value: 0x1020000
+
+    Key  : Hypervisor.Flags.VpAssistPage
+    Value: 0
+
+    Key  : Hypervisor.Flags.VsmAvailable
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.AccessStats
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.CrashdumpEnlightened
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.CreateVirtualProcessor
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.DisableHyperthreading
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.HostTimelineSync
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.HypervisorDebuggingEnabled
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.IsHyperV
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.LivedumpEnlightened
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.MapDeviceInterrupt
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.MceEnlightened
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.Nested
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.StartLogicalProcessor
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.Value
+    Value: 0
+
+    Key  : Hypervisor.RootFlags.ValueHex
+    Value: 0x0
+
+    Key  : SecureKernel.HalpHvciEnabled
+    Value: 0
+
+    Key  : WER.OS.Branch
+    Value: ge_release
+
+    Key  : WER.OS.Platform
+    Value: Windows
+
+    Key  : WER.OS.Version
+    Value: 10.0.26300.1
+
+    Key  : WER.System.BIOSRevision
+    Value: 5.17.0.0
+
+
+BUGCHECK_CODE:  141
+
+BUGCHECK_P1: ffffad0d79dd6010
+
+BUGCHECK_P2: fffff8064f9c7e40
+
+BUGCHECK_P3: 0
+
+BUGCHECK_P4: ffffad0d8ccbb080
+
+FILE_IN_CAB:  WATCHDOG-20261207-0840.dmp
+
+DUMP_FILE_ATTRIBUTES: 0x10
+  Live Generated Dump
+
+FAULTING_THREAD:  ffffad0d837b0180
+
+TAG_NOT_DEFINED_202b:  *** Unknown TAG in analysis list 202b
+
+
+VIDEO_TDR_CONTEXT: dt dxgkrnl!_TDR_RECOVERY_CONTEXT ffffad0d79dd6010
+dt dxgkrnl!_TDR_RECOVERY_CONTEXT ffffad0d79dd6010
+Symbol dxgkrnl!_TDR_RECOVERY_CONTEXT not found.
+
+PROCESS_OBJECT: ffffad0d8ccbb080
+
+PROCESS_NAME:  msedge.exe
+
+IP_IN_PAGED_CODE: 
+amdkmdag+1e7e40
+fffff806`4f9c7e40 4053            push    rbx
+
+STACK_TEXT:  
+fffffb0d`08dfee30 fffff806`add9cf95     : 00000000`00000000 00000000`00000000 fffffb0d`08dfef00 ffffad0d`837b0180 : nt!IopLiveDumpCollectPages+0xd9
+fffffb0d`08dfee80 fffff806`ae37d3bf     : 00000000`00000000 ffffad0d`837b0180 fffffb0d`08dfef00 00000000`00000002 : nt!IopLiveDumpEndMirroringCallback+0x55
+fffffb0d`08dfeeb0 fffff806`add9c5be     : 00000000`00000000 00000000`00000000 ffffad0d`951ef6a0 fffffb0d`08dff378 : nt!MmDuplicateMemory+0x2e7
+fffffb0d`08dfef40 fffff806`add9c6a0     : 00000000`00000000 fffff806`adebd860 00000000`00000000 00000000`00000000 : nt!IopLiveDumpCapture+0x86
+fffffb0d`08dfefa0 fffff806`adcdf4c5     : ffffad0d`951ef6a0 ffffad0d`951ef6a0 ffffad0d`951efb50 00000000`00000000 : nt!IopLiveDumpCaptureMemoryPages+0x50
+fffffb0d`08dff0e0 fffff806`ae2b874d     : 00000000`00000000 ffffad0d`931196d0 00000000`00000038 ffffe38d`c9167780 : nt!IoCaptureLiveDump+0x429
+fffffb0d`08dff310 fffff806`adf1c5f8     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : nt!DbgkpWerCaptureLiveFullDump+0x181
+fffffb0d`08dff370 fffff806`ae2cad1a     : ffffe38d`d90386b9 00000000`00003fd7 00000000`00000000 fffff806`3f9d3436 : nt!DbgkpWerProcessPolicyResult+0x30
+fffffb0d`08dff3a0 fffff806`ae2cab19     : 00000000`00000001 fffffb0d`08dff580 fffff806`4f9c7e40 ffffad0d`a0903810 : nt!DbgkWerCaptureLiveKernelDump2+0x1ea
+fffffb0d`08dff400 fffff806`3f9d1ad8     : ffffe38d`d59747e0 ffffe38d`d59747e0 ffffe38d`d90386b9 00000000`00004000 : nt!DbgkWerCaptureLiveKernelDump+0x69
+fffffb0d`08dff480 fffff806`4e1e0592     : 00000000`00000006 00000000`00000006 ffffad0d`837b8000 ffffad0d`837beee0 : dxgkrnl!TdrCollectDbgInfoStage1+0xe28
+fffffb0d`08dff660 fffff806`4e2379de     : ffffad0d`837b8000 ffffad0d`837b8000 ffffad0d`836da000 00000000`00000000 : dxgmms2!VidSchiResetEngine+0x38e
+fffffb0d`08dff850 fffff806`4e259056     : fffffb0d`00000000 ffffad0d`836da000 fffffb0d`08dff999 00000000`00000000 : dxgmms2!VidSchiResetEngines+0xea
+fffffb0d`08dff8a0 fffff806`4e257e41     : fffffb0d`08dff999 00000000`00000000 ffffad0d`836da000 00000000`00632d73 : dxgmms2!VidSchiCheckHwProgress+0x316
+fffffb0d`08dff930 fffff806`4e1ad15e     : ffffad0d`836da000 ffffad0d`836da000 fffff780`00000320 ffffad0d`836da118 : dxgmms2!VidSchiWaitForSchedulerEvents+0x1b1
+fffffb0d`08dffa00 fffff806`4e259a12     : ffffad0d`836da000 fffffb0d`08dffb70 ffffad0d`8ec6c000 ffffad0d`8ee7e7d0 : dxgmms2!VidSchiScheduleCommandToRun+0x32e
+fffffb0d`08dffb20 fffff806`4e237b6c     : ffffad0d`836da500 ffffad0d`836da000 fffff806`4e237a90 00000000`00000000 : dxgmms2!VidSchiRun_PriorityTable+0x42
+fffffb0d`08dffb70 fffff806`adc90fea     : ffffad0d`837b0180 fffff806`00000001 ffff8081`05140180 024fe07f`b4bbbdff : dxgmms2!VidSchiWorkerThread+0xdc
+fffffb0d`08dffbb0 fffff806`adebceb4     : ffff8081`05140180 ffffad0d`837b0180 fffff806`adc90f90 00000000`00a00000 : nt!PspSystemThreadStartup+0x5a
+fffffb0d`08dffc00 00000000`00000000     : fffffb0d`08e00000 fffffb0d`08df9000 00000000`00000000 00000000`00000000 : nt!KiStartSystemThread+0x34
+
+
+SYMBOL_NAME:  amdkmdag+1e7e40
+
+MODULE_NAME: amdkmdag
+
+IMAGE_NAME:  amdkmdag.sys
+
+STACK_COMMAND: .process /r /p 0xffffad0d756c2040; .thread /r /p 0xffffad0d837b0180 ; kb
+
+FAILURE_BUCKET_ID:  LKD_0x141_IMAGE_amdkmdag.sys
+
+OS_VERSION:  10.0.26300.1
+
+BUILDLAB_STR:  ge_release
+
+OSPLATFORM_TYPE:  x64
+
+OSNAME:  Windows 10
+
+FAILURE_ID_HASH:  {48b738dd-5a92-7ff8-63d0-f075fc680fe0}
+
+Followup:     MachineOwner
+---------
+
+Bugcheck code 00000141
+Arguments ffffad0d`79dd6010 fffff806`4f9c7e40 00000000`00000000 ffffad0d`8ccbb080
+ # RetAddr               : Args to Child                                                           : Call Site
+00 fffff806`add9cf95     : 00000000`00000000 00000000`00000000 fffffb0d`08dfef00 ffffad0d`837b0180 : nt!IopLiveDumpCollectPages+0xd9
+01 fffff806`ae37d3bf     : 00000000`00000000 ffffad0d`837b0180 fffffb0d`08dfef00 00000000`00000002 : nt!IopLiveDumpEndMirroringCallback+0x55
+02 fffff806`add9c5be     : 00000000`00000000 00000000`00000000 ffffad0d`951ef6a0 fffffb0d`08dff378 : nt!MmDuplicateMemory+0x2e7
+03 fffff806`add9c6a0     : 00000000`00000000 fffff806`adebd860 00000000`00000000 00000000`00000000 : nt!IopLiveDumpCapture+0x86
+04 fffff806`adcdf4c5     : ffffad0d`951ef6a0 ffffad0d`951ef6a0 ffffad0d`951efb50 00000000`00000000 : nt!IopLiveDumpCaptureMemoryPages+0x50
+05 fffff806`ae2b874d     : 00000000`00000000 ffffad0d`931196d0 00000000`00000038 ffffe38d`c9167780 : nt!IoCaptureLiveDump+0x429
+06 fffff806`adf1c5f8     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : nt!DbgkpWerCaptureLiveFullDump+0x181
+07 fffff806`ae2cad1a     : ffffe38d`d90386b9 00000000`00003fd7 00000000`00000000 fffff806`3f9d3436 : nt!DbgkpWerProcessPolicyResult+0x30
+08 fffff806`ae2cab19     : 00000000`00000001 fffffb0d`08dff580 fffff806`4f9c7e40 ffffad0d`a0903810 : nt!DbgkWerCaptureLiveKernelDump2+0x1ea
+09 fffff806`3f9d1ad8     : ffffe38d`d59747e0 ffffe38d`d59747e0 ffffe38d`d90386b9 00000000`00004000 : nt!DbgkWerCaptureLiveKernelDump+0x69
+0a fffff806`4e1e0592     : 00000000`00000006 00000000`00000006 ffffad0d`837b8000 ffffad0d`837beee0 : dxgkrnl!TdrCollectDbgInfoStage1+0xe28
+0b fffff806`4e2379de     : ffffad0d`837b8000 ffffad0d`837b8000 ffffad0d`836da000 00000000`00000000 : dxgmms2!VidSchiResetEngine+0x38e
+0c fffff806`4e259056     : fffffb0d`00000000 ffffad0d`836da000 fffffb0d`08dff999 00000000`00000000 : dxgmms2!VidSchiResetEngines+0xea
+0d fffff806`4e257e41     : fffffb0d`08dff999 00000000`00000000 ffffad0d`836da000 00000000`00632d73 : dxgmms2!VidSchiCheckHwProgress+0x316
+0e fffff806`4e1ad15e     : ffffad0d`836da000 ffffad0d`836da000 fffff780`00000320 ffffad0d`836da118 : dxgmms2!VidSchiWaitForSchedulerEvents+0x1b1
+0f fffff806`4e259a12     : ffffad0d`836da000 fffffb0d`08dffb70 ffffad0d`8ec6c000 ffffad0d`8ee7e7d0 : dxgmms2!VidSchiScheduleCommandToRun+0x32e
+10 fffff806`4e237b6c     : ffffad0d`836da500 ffffad0d`836da000 fffff806`4e237a90 00000000`00000000 : dxgmms2!VidSchiRun_PriorityTable+0x42
+11 fffff806`adc90fea     : ffffad0d`837b0180 fffff806`00000001 ffff8081`05140180 024fe07f`b4bbbdff : dxgmms2!VidSchiWorkerThread+0xdc
+12 fffff806`adebceb4     : ffff8081`05140180 ffffad0d`837b0180 fffff806`adc90f90 00000000`00a00000 : nt!PspSystemThreadStartup+0x5a
+13 00000000`00000000     : fffffb0d`08e00000 fffffb0d`08df9000 00000000`00000000 00000000`00000000 : nt!KiStartSystemThread+0x34
+Browse full module list
+start             end                 module name
+fffff806`4f7e0000 fffff806`5594a000   amdkmdag   (no symbols)           
+quit:
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Kernel.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Usb4Kd.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\winrt.natvis'

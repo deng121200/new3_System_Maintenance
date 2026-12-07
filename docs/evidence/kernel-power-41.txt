@@ -1,0 +1,34 @@
+COMMAND START: 2026-12-07 11:26:48 +08:00
+
+TimeCreated                  : 2026/12/7 9:45:22
+RecordId                     : 2227
+BugcheckCode                 : 0
+SleepInProgress              : 0
+PowerButtonTimestamp         : 0
+LongPowerButtonPressDetected : false
+Checkpoint                   : 16
+WHEABootErrorCount           : 0
+
+
+TimeCreated                  : 2026/12/7 9:48:46
+RecordId                     : 2330
+BugcheckCode                 : 0
+SleepInProgress              : 0
+PowerButtonTimestamp         : 0
+LongPowerButtonPressDetected : false
+Checkpoint                   : 0
+WHEABootErrorCount           : 0
+
+
+TimeCreated                  : 2026/12/7 9:55:38
+RecordId                     : 2430
+BugcheckCode                 : 239
+SleepInProgress              : 0
+PowerButtonTimestamp         : 0
+LongPowerButtonPressDetected : false
+Checkpoint                   : 0
+WHEABootErrorCount           : 0
+
+COUNT=3
+EXIT CODE: 
+COMMAND END: 2026-12-07 11:26:48 +08:00

@@ -1,0 +1,279 @@
+Opened log file 'C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\logs\windbg-watchdog-0950-small.txt'
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+
+************* Preparing the environment for Debugger Extensions Gallery repositories **************
+   ExtensionRepository : Implicit
+   UseExperimentalFeatureForNugetShare : true
+   AllowNugetExeUpdate : true
+   NonInteractiveNuget : true
+   AllowNugetMSCredentialProviderInstall : true
+   AllowParallelInitializationOfLocalRepositories : true
+
+   -- Configuring repositories
+      ----> Repository : LocalInstalled, Enabled: true
+      ----> Repository : UserExtensions, Enabled: true
+
+>>>>>>>>>>>>> Preparing the environment for Debugger Extensions Gallery repositories completed, duration 0.000 seconds
+
+************* Waiting for Debugger Extensions Gallery to Initialize **************
+
+>>>>>>>>>>>>> Waiting for Debugger Extensions Gallery to Initialize completed, duration 0.016 seconds
+   ----> Repository : UserExtensions, Enabled: true, Packages count: 0
+   ----> Repository : LocalInstalled, Enabled: true, Packages count: 46
+
+Microsoft (R) Windows Debugger Version 10.0.29708.1000 AMD64
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+
+Loading Dump File [C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\raw\LiveKernelReports\WATCHDOG\WATCHDOG-20261207-0950.dmp]
+Mini Kernel Dump File: Only registers and stack trace are available
+
+
+************* Path validation summary **************
+Response                         Time (ms)     Location
+Deferred                                       srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+Symbol search path is: srv*C:\Users\RenDesktop01\Ren\AITools\GPTworks\new3_System Maintenance\.scratch\power-fault-20261207\symbols*https://msdl.microsoft.com/download/symbols
+Executable search path is: 
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\atlmfc.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\concurrency.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\cpp_rest.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Kernel.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\ObjectiveC.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\stl.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Usb4Kd.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Data.Json.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Media.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\windows.natvis'
+NatVis script successfully loaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\winrt.natvis'
+Windows 10 Kernel Version 26300 MP (12 procs) Free x64
+Product: WinNt, suite: TerminalServer SingleUserTS
+Kernel base = 0xfffff805`95c00000 PsLoadedModuleList = 0xfffff805`96af56a0
+Debug session time: Mon Dec  7 09:50:00.929 2026 (UTC + 8:00)
+System Uptime: 0 days 0:01:17.669
+Loading Kernel Symbols
+...............................................................
+................................................................
+.....................................
+Loading User Symbols
+PEB is paged out (Peb.Ldr = 00000054`47daf018).  Type ".hh dbgerr001" for details
+Mini Kernel Dump does not contain unloaded driver list
+ReadVirtual() failed in GetXStateConfiguration() first read attempt (error == 0.)
+For analysis of this file, run !analyze -v
+2: kd> .symfix; .reload; !analyze -v; .bugcheck; !locks; kb; q
+Loading Kernel Symbols
+..
+
+Press ctrl-c (cdb, kd, ntsd) or ctrl-break (windbg) to abort symbol loads that take too long.
+Run !sym noisy before .reload to track down problems loading symbols.
+
+.............................................................
+................................................................
+.....................................
+Loading User Symbols
+PEB is paged out (Peb.Ldr = 00000054`47daf018).  Type ".hh dbgerr001" for details
+Mini Kernel Dump does not contain unloaded driver list
+Loading Kernel Symbols
+..
+
+Press ctrl-c (cdb, kd, ntsd) or ctrl-break (windbg) to abort symbol loads that take too long.
+Run !sym noisy before .reload to track down problems loading symbols.
+
+.............................................................
+................................................................
+.....................................
+Loading User Symbols
+PEB is paged out (Peb.Ldr = 00000054`47daf018).  Type ".hh dbgerr001" for details
+Mini Kernel Dump does not contain unloaded driver list
+*******************************************************************************
+*                                                                             *
+*                        Bugcheck Analysis                                    *
+*                                                                             *
+*******************************************************************************
+
+VIDEO_MINIPORT_FAILED_LIVEDUMP (1b0)
+The DXGKRNL detected a problem and has captured a live dump to collect debug information.
+(This code can never be used for a real BugCheck; it is used to identify live dumps.)
+Livedumps triggered by dxgkrnl when a miniport driver failed
+Arguments:
+Arg1: 0000000000000002, Start device failed
+Arg2: ffffffffc0000001, NTSTATUS
+Arg3: 0000000000000108, Reserved
+Arg4: fffff80538474688, Reserved
+
+Debugging Details:
+------------------
+
+Mini Kernel Dump does not contain unloaded driver list
+
+KEY_VALUES_STRING: 1
+
+    Key  : Analysis.CPU.mSec
+    Value: 3421
+
+    Key  : Analysis.Elapsed.mSec
+    Value: 11207
+
+    Key  : Analysis.IO.Other.Mb
+    Value: 7
+
+    Key  : Analysis.IO.Read.Mb
+    Value: 1
+
+    Key  : Analysis.IO.Write.Mb
+    Value: 8
+
+    Key  : Analysis.Init.CPU.mSec
+    Value: 671
+
+    Key  : Analysis.Init.Elapsed.mSec
+    Value: 36210
+
+    Key  : Analysis.Memory.CommitPeak.Mb
+    Value: 104
+
+    Key  : Analysis.Version.DbgEng
+    Value: 10.0.29708.1000
+
+    Key  : Analysis.Version.Description
+    Value: 10.2608.26.1 amd64fre
+
+    Key  : Analysis.Version.Ext
+    Value: 1.2608.26.1
+
+    Key  : Bugcheck.Code.LegacyAPI
+    Value: 0x1b0
+
+    Key  : Bugcheck.Code.TargetModel
+    Value: 0x1b0
+
+    Key  : Dump.Attributes.AsUlong
+    Value: 0x18
+
+    Key  : Dump.Attributes.KernelGeneratedTriageDump
+    Value: 1
+
+    Key  : Failure.Bucket
+    Value: LKD_0x1B0_dxgkrnl!DxgCreateLiveDumpWithDriverBlob
+
+    Key  : Failure.Hash
+    Value: {a6956ab6-031b-39a9-c903-4f792be352d4}
+
+    Key  : WER.OS.Platform
+    Value: Windows
+
+    Key  : WER.OS.Version
+    Value: 10.0.26300.0
+
+
+BUGCHECK_CODE:  1b0
+
+BUGCHECK_P1: 2
+
+BUGCHECK_P2: ffffffffc0000001
+
+BUGCHECK_P3: 108
+
+BUGCHECK_P4: fffff80538474688
+
+FILE_IN_CAB:  WATCHDOG-20261207-0950.dmp
+
+DUMP_FILE_ATTRIBUTES: 0x18
+  Kernel Generated Triage Dump
+  Live Generated Dump
+
+FAULTING_THREAD:  ffffc985b7011080
+
+PROCESS_NAME:  csrss.exe
+
+STACK_TEXT:  
+fffff600`ab5172b0 fffff805`27ba7228     : ffffc985`b9156cb0 00000000`00000000 00000000`00000000 00000000`00000002 : watchdog!WdpDbgCaptureTriageDump+0xe6
+fffff600`ab517320 fffff805`27ba3c48     : ffff8082`f8fc7a00 00000000`000001b0 00000000`00000002 fffff600`ab517450 : watchdog!WdDbgReportRecreate+0x108
+fffff600`ab517380 fffff805`27d85904     : ffff8082`f8fc7a10 fffff600`ab517460 ffffc985`addef120 ffffffff`c0000001 : watchdog!WdDbgReportCreate+0x58
+fffff600`ab5173f0 fffff805`27e243da     : 00000000`00000108 ffffc985`b20ef180 ffff8082`f8fc7a10 ffffc985`b221f070 : dxgkrnl!DxgCreateLiveDumpWithDriverBlob+0x154
+fffff600`ab517480 fffff805`27e25171     : ffffc985`adc68000 00000000`00000000 ffffc985`b20ef180 ffff8082`f87d2e00 : dxgkrnl!DpiFdoStartAdapter+0x1cb2
+fffff600`ab517680 fffff805`27e24df8     : ffffc985`b20ef180 fffff600`ab5177d0 00000000`00000000 ffffc985`b221f070 : dxgkrnl!DpiFdoStartNonLdaAdapter+0x85
+fffff600`ab5176d0 fffff805`27e24713     : fffff805`3d8dce50 00000000`00000001 00000000`00000000 00000000`00000000 : dxgkrnl!DpiFdoStartAdapterThreadImpl+0x60c
+fffff600`ab517840 fffff805`27d5e5e2     : fffff805`27d2bf00 00000000`00000000 00000000`00000000 00000000`00000000 : dxgkrnl!DpiFdoStartAdapterThread+0x33
+fffff600`ab517870 fffff805`27fbd86a     : ffffffff`fffffffd 00000000`00000000 00000000`00000000 fffff805`27ba8176 : dxgkrnl!DpiSessionCreateCallback+0x7e
+fffff600`ab5178d0 fffff805`27ba452a     : 00000000`00000000 00000000`000000f4 00000000`00000000 00000000`000000f4 : dxgkrnl!DxgkNotifySessionStateChange+0x5a
+fffff600`ab517920 fffff805`27ad3bf7     : 00000000`00000000 fffff805`3d8dce50 fffff600`ab517980 fffff805`27ad60bd : watchdog!SMgrNotifySessionChange+0x4a
+fffff600`ab517950 fffff805`3d699323     : 0000022a`2c106ff4 00000000`000000f8 fffff805`3d8dce48 fffff805`3d8dce50 : win32k!SysEntrySMgrNotifySessionChange+0x17
+fffff600`ab517980 fffff805`3d6992b5     : 00000000`00000040 00000000`00000000 00000000`00000000 00000000`000000f4 : win32kbase!SysEntrySMgrNotifySessionChange+0x33
+fffff600`ab5179b0 fffff805`3d699525     : 00000000`00000010 00000000`00050282 fffff600`ab517a08 00000000`00000018 : win32kbase!DrvNotifySessionStateChange+0x45
+fffff600`ab5179e0 fffff805`3d7fd74c     : 00000000`00000001 00000000`00000001 00000000`00000000 00000000`00000000 : win32kbase!InitializeGreCSRSS+0xd
+fffff600`ab517a10 fffff805`27ad4894     : 00000000`000000f8 fffff600`ab517b20 00000000`00000001 00000000`000000f4 : win32kbase!Win32kBaseUserInitialize+0x21c
+fffff600`ab517a70 fffff805`962cf528     : ffffc985`b7011080 0000022a`2c110301 00000000`00000000 00000054`47b8dd01 : win32k!NtUserInitialize+0x34
+fffff600`ab517aa0 00007ffb`b0e8a864     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : nt!KiSystemServiceCopyEnd+0x28
+00000054`47b8f6d8 00000000`00000000     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : 0x00007ffb`b0e8a864
+
+
+SYMBOL_NAME:  dxgkrnl!DxgCreateLiveDumpWithDriverBlob+154
+
+MODULE_NAME: dxgkrnl
+
+IMAGE_NAME:  dxgkrnl.sys
+
+IMAGE_VERSION:  10.0.26100.9974
+
+STACK_COMMAND: .process /r /p 0xffffc985b7010080; .thread /r /p 0xffffc985b7011080 ; kb
+
+BUCKET_ID_FUNC_OFFSET:  154
+
+FAILURE_BUCKET_ID:  LKD_0x1B0_dxgkrnl!DxgCreateLiveDumpWithDriverBlob
+
+OS_VERSION:  10.0.26300.0
+
+OSPLATFORM_TYPE:  x64
+
+OSNAME:  Windows 10
+
+FAILURE_ID_HASH:  {a6956ab6-031b-39a9-c903-4f792be352d4}
+
+Followup:     MachineOwner
+---------
+
+Bugcheck code 000001B0
+Arguments 00000000`00000002 ffffffff`c0000001 00000000`00000108 fffff805`38474688
+Unable to get value of PsActiveProcessHead.Flink
+**** DUMP OF ALL RESOURCE OBJECTS ****
+ERROR: reading list head at 0xfffff80596afae60
+0 total locks
+ # RetAddr               : Args to Child                                                           : Call Site
+00 fffff805`27ba7228     : ffffc985`b9156cb0 00000000`00000000 00000000`00000000 00000000`00000002 : watchdog!WdpDbgCaptureTriageDump+0xe6
+01 fffff805`27ba3c48     : ffff8082`f8fc7a00 00000000`000001b0 00000000`00000002 fffff600`ab517450 : watchdog!WdDbgReportRecreate+0x108
+02 fffff805`27d85904     : ffff8082`f8fc7a10 fffff600`ab517460 ffffc985`addef120 ffffffff`c0000001 : watchdog!WdDbgReportCreate+0x58
+03 fffff805`27e243da     : 00000000`00000108 ffffc985`b20ef180 ffff8082`f8fc7a10 ffffc985`b221f070 : dxgkrnl!DxgCreateLiveDumpWithDriverBlob+0x154
+04 fffff805`27e25171     : ffffc985`adc68000 00000000`00000000 ffffc985`b20ef180 ffff8082`f87d2e00 : dxgkrnl!DpiFdoStartAdapter+0x1cb2
+05 fffff805`27e24df8     : ffffc985`b20ef180 fffff600`ab5177d0 00000000`00000000 ffffc985`b221f070 : dxgkrnl!DpiFdoStartNonLdaAdapter+0x85
+06 fffff805`27e24713     : fffff805`3d8dce50 00000000`00000001 00000000`00000000 00000000`00000000 : dxgkrnl!DpiFdoStartAdapterThreadImpl+0x60c
+07 fffff805`27d5e5e2     : fffff805`27d2bf00 00000000`00000000 00000000`00000000 00000000`00000000 : dxgkrnl!DpiFdoStartAdapterThread+0x33
+08 fffff805`27fbd86a     : ffffffff`fffffffd 00000000`00000000 00000000`00000000 fffff805`27ba8176 : dxgkrnl!DpiSessionCreateCallback+0x7e
+09 fffff805`27ba452a     : 00000000`00000000 00000000`000000f4 00000000`00000000 00000000`000000f4 : dxgkrnl!DxgkNotifySessionStateChange+0x5a
+0a fffff805`27ad3bf7     : 00000000`00000000 fffff805`3d8dce50 fffff600`ab517980 fffff805`27ad60bd : watchdog!SMgrNotifySessionChange+0x4a
+0b fffff805`3d699323     : 0000022a`2c106ff4 00000000`000000f8 fffff805`3d8dce48 fffff805`3d8dce50 : win32k!SysEntrySMgrNotifySessionChange+0x17
+0c fffff805`3d6992b5     : 00000000`00000040 00000000`00000000 00000000`00000000 00000000`000000f4 : win32kbase!SysEntrySMgrNotifySessionChange+0x33
+0d fffff805`3d699525     : 00000000`00000010 00000000`00050282 fffff600`ab517a08 00000000`00000018 : win32kbase!DrvNotifySessionStateChange+0x45
+0e fffff805`3d7fd74c     : 00000000`00000001 00000000`00000001 00000000`00000000 00000000`00000000 : win32kbase!InitializeGreCSRSS+0xd
+0f fffff805`27ad4894     : 00000000`000000f8 fffff600`ab517b20 00000000`00000001 00000000`000000f4 : win32kbase!Win32kBaseUserInitialize+0x21c
+10 fffff805`962cf528     : ffffc985`b7011080 0000022a`2c110301 00000000`00000000 00000054`47b8dd01 : win32k!NtUserInitialize+0x34
+11 00007ffb`b0e8a864     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : nt!KiSystemServiceCopyEnd+0x28
+12 00000000`00000000     : 00000000`00000000 00000000`00000000 00000000`00000000 00000000`00000000 : 0x00007ffb`b0e8a864
+quit:
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\atlmfc.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\concurrency.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\cpp_rest.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Kernel.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\ObjectiveC.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\stl.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Usb4Kd.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Data.Json.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Geolocation.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Devices.Sensors.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\Windows.Media.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\windows.natvis'
+NatVis script unloaded from 'C:\Program Files\WindowsApps\Microsoft.WinDbg_1.2612.1001.0_x64__8wekyb3d8bbwe\amd64\Visualizers\winrt.natvis'

@@ -1,0 +1,276 @@
+CURRENT_AMD_DISPLAY_PACKAGE
+Microsoft PnP Utility
+
+Instance ID:                ROOT\DISPLAY\0000
+Device Description:         GameViewer Virtual Display Adapter
+Class Name:                 Display
+Class GUID:                 {4d36e968-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          GameViewer
+Status:                     Started
+Driver Name:                oem38.inf
+Matching Drivers:
+    Driver Name:            oem38.inf
+    Original Name:          gamevieweridddriver.inf
+    Provider Name:          GameViewer
+    Class Name:             Display
+    Class GUID:             {4d36e968-e325-11ce-bfc1-08002be10318}
+    Driver Version:         02/28/2026 15.6.5.199
+    Signer Name:            Microsoft Windows Hardware Compatibility Publisher
+    Matching Device ID:     Root\GameViewerIddDriver
+    Driver Rank:            00FF0000
+    Driver Status:          Best Ranked / Installed
+
+Instance ID:                PCI\VEN_1002&DEV_731F&SUBSYS_51011849&REV_C1\6&211e7886&0&00000019
+Device Description:         AMD Radeon RX 5700 XT
+Class Name:                 Display
+Class GUID:                 {4d36e968-e325-11ce-bfc1-08002be10318}
+Manufacturer Name:          Advanced Micro Devices, Inc.
+Status:                     Problem
+Problem Code:               39 (0x27) [CM_PROB_DRIVER_FAILED_LOAD]
+Problem Status:             0xC0000006
+Driver Name:                oem4.inf
+Matching Drivers:
+    Driver Name:            oem4.inf
+    Original Name:          u0417878.inf
+    Provider Name:          Advanced Micro Devices, Inc.
+    Class Name:             Display
+    Class GUID:             {4d36e968-e325-11ce-bfc1-08002be10318}
+    Driver Version:         07/24/2025 32.0.21025.1024
+    Signer Name:            Microsoft Windows Hardware Compatibility Publisher
+    Matching Device ID:     PCI\VEN_1002&DEV_731F&SUBSYS_51011849&REV_C1
+    Driver Rank:            00CF0000
+    Driver Status:          Best Ranked / Installed
+                            
+    Driver Name:            oem4.inf
+    Original Name:          u0417878.inf
+    Provider Name:          Advanced Micro Devices, Inc.
+    Class Name:             Display
+    Class GUID:             {4d36e968-e325-11ce-bfc1-08002be10318}
+    Driver Version:         07/24/2025 32.0.21025.1024
+    Signer Name:            Microsoft Windows Hardware Compatibility Publisher
+    Matching Device ID:     PCI\VEN_1002&DEV_731F&REV_C1
+    Driver Rank:            00CF2000
+    Driver Status:          Outranked
+                            
+    Driver Name:            display.inf
+    Provider Name:          Microsoft
+    Class Name:             Display
+    Class GUID:             {4d36e968-e325-11ce-bfc1-08002be10318}
+    Driver Version:         06/21/2006 10.0.26100.1
+    Signer Name:            Microsoft Windows
+    Matching Device ID:     PCI\CC_0300
+    Driver Rank:            00FB2006
+    Driver Status:          Outranked
+
+CURRENT_DRIVERSTORE_PACKAGES
+
+Published Name:     oem31.inf
+Original Name:      amdafd.inf
+Provider Name:      AMD
+Class Name:         System
+Driver Version:     06/07/2024 24.10.0.1
+Published Name:     oem7.inf
+Original Name:      amdfendr.inf
+Provider Name:      Advanced Micro Devices, Inc.
+Class Name:         System
+Driver Version:     01/27/2025 25.10.0.1
+Published Name:     oem11.inf
+Original Name:      amdgpio2.inf
+Provider Name:      Advanced Micro Devices, Inc
+Class Name:         System
+Driver Version:     09/09/2025 2.2.0.134
+Published Name:     oem15.inf
+Original Name:      amdgpio3.inf
+Provider Name:      Advanced Micro Devices, Inc.
+Class Name:         System
+Driver Version:     09/09/2025 3.0.3.0
+Published Name:     oem30.inf
+Original Name:      amdpcibridgeextension.inf
+Provider Name:      AMD
+Class Name:         Extension
+Driver Version:     04/04/2024 24.20.0.0
+Published Name:     oem12.inf
+Original Name:      amdpcidev.inf
+Provider Name:      Advanced Micro Devices
+Class Name:         System
+Driver Version:     09/09/2025 1.0.0.90
+Published Name:     oem14.inf
+Original Name:      amdpsp.inf
+Provider Name:      Advanced Micro Devices Inc.
+Class Name:         SecurityDevices
+Driver Version:     09/09/2025 5.40.0.0
+Published Name:     oem34.inf
+Original Name:      amdsdwc.inf
+Provider Name:      AMD
+Class Name:         System
+Driver Version:     06/18/2025 1.0.0.47
+Published Name:     oem36.inf
+Original Name:      amdsdwsext.inf
+Provider Name:      AMD
+Class Name:         Extension
+Driver Version:     03/28/2024 1.0.2.0
+Published Name:     oem5.inf
+Original Name:      amdxe.inf
+Provider Name:      AMD
+Class Name:         System
+Driver Version:     03/21/2024 24.20.0.10
+Published Name:     oem16.inf
+Original Name:      hdx_asusext_rtk.inf
+Provider Name:      Realtek Semiconductor Corp.
+Class Name:         Extension
+Driver Version:     09/16/2025 6.0.9888.1
+Published Name:     oem13.inf
+Original Name:      smbusamd.inf
+Provider Name:      Advanced Micro Devices, Inc
+Class Name:         System
+Driver Version:     09/09/2025 5.12.0.44
+Published Name:     oem40.inf
+Original Name:      uuycinput.inf
+Provider Name:      Netease
+Class Name:         System
+Driver Version:     11/09/2026 1.0.0.2
+Published Name:     oem41.inf
+Original Name:      uuycinputmf.inf
+Provider Name:      Netease
+Class Name:         Mouse
+Driver Version:     11/09/2026 1.0.0.2
+Published Name:     oem39.inf
+Original Name:      vigembus.inf
+Provider Name:      Nefarius Software Solutions e.U.
+Class Name:         System
+Driver Version:     08/30/2022 1.21.442.0
+Published Name:     oem6.inf
+Original Name:      amdfdans.inf
+Provider Name:      Advanced Micro Devices, Inc.
+Class Name:         SoftwareComponent
+Driver Version:     06/21/2024 1.0.2310.3
+Published Name:     oem8.inf
+Original Name:      amdocl.inf
+Provider Name:      Advanced Micro Devices, Inc.
+Class Name:         SoftwareComponent
+Driver Version:     07/24/2025 32.0.21025.1024
+Published Name:     oem32.inf
+Original Name:      amdsafd.inf
+Provider Name:      AMD
+Class Name:         MEDIA
+Driver Version:     06/05/2024 1.0.0.14
+Published Name:     oem35.inf
+Original Name:      amdsdws.inf
+Provider Name:      AMD
+Class Name:         MEDIA
+Driver Version:     06/18/2025 1.0.0.60
+Published Name:     oem9.inf
+Original Name:      amdwin-u0417878.inf
+Provider Name:      Advanced Micro Devices, Inc.
+Class Name:         SoftwareComponent
+Driver Version:     07/24/2025 32.0.21025.1024
+Published Name:     oem33.inf
+Original Name:      atihdwt6.inf
+Provider Name:      Advanced Micro Devices
+Class Name:         MEDIA
+Driver Version:     03/17/2025 10.0.1.40
+Published Name:     oem38.inf
+Original Name:      gamevieweridddriver.inf
+Provider Name:      GameViewer
+Class Name:         Display
+Driver Version:     02/28/2026 15.6.5.199
+Published Name:     oem17.inf
+Original Name:      hdxasus.inf
+Provider Name:      Realtek Semiconductor Corp.
+Class Name:         MEDIA
+Driver Version:     09/16/2025 6.0.9888.1
+Published Name:     oem42.inf
+Original Name:      nevaudio.inf
+Provider Name:      NetEase
+Class Name:         MEDIA
+Driver Version:     09/02/2026 20.5.4.811
+Published Name:     oem0.inf
+Original Name:      prnms009.inf
+Provider Name:      Microsoft
+Class Name:         Printer
+Driver Version:     06/21/2006 10.0.26100.4484
+Published Name:     oem18.inf
+Original Name:      realtekapo.inf
+Provider Name:      Realtek
+Class Name:         AudioProcessingObject
+Driver Version:     07/10/2025 13.0.6000.1905
+Published Name:     oem21.inf
+Original Name:      realtekasio.inf
+Provider Name:      Realtek
+Class Name:         SoftwareComponent
+Driver Version:     08/28/2024 1.0.13.1
+Published Name:     oem20.inf
+Original Name:      realtekhsa.inf
+Provider Name:      Realtek
+Class Name:         SoftwareComponent
+Driver Version:     09/11/2025 11.0.6000.377
+Published Name:     oem19.inf
+Original Name:      realtekservice.inf
+Provider Name:      Realtek
+Class Name:         SoftwareComponent
+Driver Version:     09/16/2025 1.0.901.0
+Published Name:     oem22.inf
+Original Name:      rt25cx21x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     09/19/2025 1125.27.50.919
+Published Name:     oem23.inf
+Original Name:      rt25dcx21x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     09/19/2025 1124.27.50.919
+Published Name:     oem24.inf
+Original Name:      rt26cx21x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     09/19/2025 1126.27.50.919
+Published Name:     oem25.inf
+Original Name:      rt27cx21x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     09/19/2025 1127.27.50.919
+Published Name:     oem26.inf
+Original Name:      rt27dcx21x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     09/19/2025 1110.27.50.919
+Published Name:     oem27.inf
+Original Name:      rt68cx21x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     09/19/2025 1168.27.50.919
+Published Name:     oem28.inf
+Original Name:      rt68dcx21x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     09/19/2025 1166.27.50.919
+Published Name:     oem29.inf
+Original Name:      rtots640x64.inf
+Provider Name:      Realtek
+Class Name:         Net
+Driver Version:     08/22/2025 10.78.50.822
+Published Name:     oem4.inf
+Original Name:      u0417878.inf
+Provider Name:      Advanced Micro Devices, Inc.
+Class Name:         Display
+Driver Version:     07/24/2025 32.0.21025.1024
+Published Name:     oem10.inf
+Original Name:      voiceclarityep_audio_component.inf
+Provider Name:      Microsoft Corporation
+Class Name:         AudioProcessingObject
+Driver Version:     10/16/2026 1.0.4.55794
+Published Name:     oem37.inf
+Original Name:      wintun.inf
+Provider Name:      WireGuard LLC
+Class Name:         Net
+Driver Version:     10/13/2021 0.14.0.0
+
+AMD_SERVICE_KEYS
+SERVICE: amduw23g-417878-33000e3f
+
+ImagePath    : \SystemRoot\System32\DriverStore\FileRepository\u0417878.inf_amd64_cf56f0cbce08e931\B417693\amdkmdag.sys
+Start        : 3
+Type         : 1
+ErrorControl : 0
+
+NOT_FOUND: amduw23g-420529-5f0fe368
